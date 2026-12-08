@@ -1,0 +1,16 @@
+{
+  "provider_type": "ikuai",
+  "access_provider_type": "ikuai",
+  "binary": "ikuai.exe",
+  "capability": "deploy",
+  "category": "other",
+  "display_name_key": "plugin.ikuai.displayName",
+  "description": "Deploy an HTTPS certificate to certificate slot 1 on an iKuai router.",
+  "icon": "ikuai.png",
+  "priority": 100,
+  "protocol_version": 4,
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}
