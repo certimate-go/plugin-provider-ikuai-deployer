@@ -1,0 +1,8 @@
+{
+  "plugin.ikuai.displayName": "iKuai",
+  "plugin.ikuai.description": "Deploy an HTTPS certificate to certificate slot 1 on an iKuai router.",
+  "plugin.ikuai.access.serverUrl": "Server URL",
+  "plugin.ikuai.access.username": "Username",
+  "plugin.ikuai.access.password": "Password",
+  "plugin.ikuai.access.allowInsecureConnections": "Skip TLS verification"
+}

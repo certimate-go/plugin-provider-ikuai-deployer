@@ -1,0 +1,8 @@
+{
+  "plugin.ikuai.displayName": "爱快",
+  "plugin.ikuai.description": "将 HTTPS 证书部署到爱快路由器的证书槽位 1。",
+  "plugin.ikuai.access.serverUrl": "服务地址",
+  "plugin.ikuai.access.username": "用户名",
+  "plugin.ikuai.access.password": "密码",
+  "plugin.ikuai.access.allowInsecureConnections": "跳过 TLS 证书校验"
+}

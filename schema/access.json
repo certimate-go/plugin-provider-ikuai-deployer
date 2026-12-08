@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ikuai",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.ikuai.access.serverUrl",
+        "required": true,
+        "inputType": "url",
+        "default": "https://192.168.9.1"
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.ikuai.access.username",
+        "required": true,
+        "default": "admin"
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.ikuai.access.password",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.ikuai.access.allowInsecureConnections"
+      }
+    ]
+  }
+}
