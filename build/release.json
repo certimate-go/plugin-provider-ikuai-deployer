@@ -1,0 +1,66 @@
+{
+  "provider_type": "ikuai",
+  "repository": "certimate-go/plugin-provider-ikuai-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "ed33c99b0acc36fe1359a66c4dd8af61e10229bf",
+  "build_run_id": "48039820030",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5823398,
+      "sha256": "da2acef2763e3bb8fb82ee529ab270d9f38494be9fdd220bea155bd32055883e"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5473427,
+      "sha256": "02fabed2c276542f7f7e202e110bd07bcd2c0287b15800a5b0572ad9dacc0f3a"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5800916,
+      "sha256": "40e63e6ec37ff132cb152a6db764479a4291b294de345acef1c886cc2fec4415"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5488800,
+      "sha256": "7455bf0c722e00ff7dad1f000ef1e7f4dd89706919a8db02f0781e65801a87e1"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5253039,
+      "sha256": "0aae42b4a210254f570fce0880a0b63ebd477b3e1580be2ca965b0164a01ee64"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5598356,
+      "sha256": "09c3b07b375561ad6bd6ff73362c13fa5761242f35c6d4a22590eb30c4f982f3"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5937952,
+      "sha256": "e0e696fd50a153b0fc8a2857bd76acf332515f6e48319da391081ea3aa50f741"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5329794,
+      "sha256": "190c53d4b5121c2b0a65e62d8aee5a4464fd49d24e586aa613b4db14efa2bd57"
+    }
+  ]
+}
